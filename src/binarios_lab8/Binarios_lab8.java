@@ -1,20 +1,16 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
- */
 package binarios_lab8;
 
-/**
- *
- * @author kyomii
- */
+import javax.swing.SwingUtilities;
+import javax.swing.UIManager;
+
 public class Binarios_lab8 {
 
-    /**
-     * @param args the command line arguments
-     */
     public static void main(String[] args) {
-        // TODO code application logic here
+        try {
+            UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
+        } catch (Exception e) {
+        }
+        SwingUtilities.invokeLater(() -> new Ventana_p().setVisible(true));
     }
-    
+
 }
